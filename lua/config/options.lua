@@ -18,6 +18,5 @@ opt.splitbelow = true
 opt.wrap = false
 opt.termguicolors = true
 opt.undofile = true
-opt.updatetime = 200
-opt.timeoutlen = 300
+opt.conceallevel = 2
 opt.clipboard = "unnamedplus"
