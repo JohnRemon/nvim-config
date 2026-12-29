@@ -3,6 +3,7 @@ return {
     "ellisonleao/gruvbox.nvim",
     opts = {
       contrast = "hard",
+      transparent = true,
     },
   },
 
@@ -11,6 +12,7 @@ return {
     name = "catppuccin",
     opts = {
       kitty = false,
+      float = { transparent = true },
     },
   },
 
