@@ -3,6 +3,7 @@
   "LuaSnip": { "branch": "master", "commit": "8f449f085441b134cc7c14f7b4cb55b881f6871a" },
   "SchemaStore.nvim": { "branch": "main", "commit": "9653e27aa10ea31111e265f17702a9ccc8db7a0e" },
   "aerial.nvim": { "branch": "master", "commit": "ca2041d96baf18b5e7374a7ec4c1c292834aaade" },
+  "backend-kitty": { "branch": "main", "commit": "755c8c0ef0fc9ffc5ada5d7e1c1fee4345db5754" },
   "blink.cmp": { "branch": "main", "commit": "78336bc89ee5365633bcf754d93df01678b5c08f" },
   "bufferline.nvim": { "branch": "main", "commit": "655133c3b4c3e5e05ec549b9f8cc2894ac6f51b3" },
   "catppuccin": { "branch": "main", "commit": "0fc09c2756ba025daca0ade5134665cadd78c5c9" },
@@ -54,6 +55,7 @@
   "persistence.nvim": { "branch": "main", "commit": "b20b2a7887bd39c1a356980b45e03250f3dce49c" },
   "plenary.nvim": { "branch": "master", "commit": "74b06c6c75e4eeb3108ec01852001636d85a932b" },
   "render-markdown.nvim": { "branch": "main", "commit": "980585a14875971b375d7736e1ac35152834fce0" },
+  "smart-splits.nvim": { "branch": "master", "commit": "5fd4fe53c2df2009e689f61511e3c474a9eccbaf" },
   "smear-cursor.nvim": { "branch": "main", "commit": "ddd99b36308bcbe67c507e388423d779107f2bd5" },
   "snacks.nvim": { "branch": "main", "commit": "f0b53692ffae53647b2cfd2627e8d9254994fa04" },
   "telescope-fzf-native.nvim": { "branch": "main", "commit": "b25b749b9db64d375d782094e2b9dce53ad53a40" },
@@ -67,7 +69,6 @@
   "vim-dadbod": { "branch": "master", "commit": "6d1d41da4873a445c5605f2005ad2c68c99d8770" },
   "vim-dadbod-completion": { "branch": "master", "commit": "8c65c6b02e8434e5360fc78097e489c05e899697" },
   "vim-dadbod-ui": { "branch": "master", "commit": "50d138979ff58fc5c4a7ab756292e43f819ab4eb" },
-  "vim-tmux-navigator": { "branch": "master", "commit": "fb217852efb294a50a10507fc8d53709696b6e23" },
   "vimtex": { "branch": "master", "commit": "f82ac76e7e5c84db98f0530b2d95bfe47e71d37b" },
   "which-key.nvim": { "branch": "main", "commit": "3aab2147e74890957785941f0c1ad87d0a44c15a" },
   "yanky.nvim": { "branch": "main", "commit": "edcbe0f6d693b9e7860626094f886a2d79cfe63b" }
