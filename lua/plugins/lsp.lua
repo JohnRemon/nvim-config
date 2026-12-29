@@ -3,8 +3,7 @@ return {
     "mason-org/mason.nvim",
     opts = {
       ensure_installed = {
-        "typescript-language-server",
-        "eslint-lsp",
+        "vtsls",
         "prettier",
         "jdtls",
         "lua-language-server",
