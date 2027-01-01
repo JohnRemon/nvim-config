@@ -1,13 +1,5 @@
 return {
   {
-    "ellisonleao/gruvbox.nvim",
-    opts = {
-      contrast = "hard",
-      transparent = true,
-    },
-  },
-
-  {
     "catppuccin/nvim",
     name = "catppuccin",
     opts = {
@@ -19,9 +11,7 @@ return {
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = function()
-        require("config.rice").apply()
-      end,
+      colorscheme = "catppuccin-mocha",
     },
   },
 }
